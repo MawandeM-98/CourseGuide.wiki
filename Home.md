@@ -1,0 +1,5 @@
+
+CourseGuide is an interactive learning app designed for Grade 12 South African students preparing for their NSC exams. It features 6 subjects: Life Sciences, Geography, Accounting, Business Studies, Mathematics, and Physics, each with 200+ multiple-choice questions based on CAPS-aligned mock exams. This is a web app to help South African Matrics to practice and test their knowledge in preparation for final exams.
+Users log in with "learner" and "learner123", select a subject, and answer randomized questions with instant feedback and detailed explanations. 
+
+The app includes a search filter, question count selector, progress tracking, and a results summary with percentage scores. It has two themes (Glassmorphism and Coffee Shop), is fully responsive for mobile and desktop, and is built with pure HTML, CSS, and JavaScript without any frameworks. The project is deployed on Vercel and hosted on GitHub.
